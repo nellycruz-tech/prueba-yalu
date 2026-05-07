@@ -1,0 +1,305 @@
+﻿/* ========== HECHO A TU MEDIDA ========== */
+.yam {
+  padding: 100px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.yam__bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #667eea11 0%, #764ba211 100%);
+}
+
+.yam__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.yam__card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 24px;
+  padding: 60px 40px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+}
+
+.yam__tag {
+  display: inline-block;
+  padding: 8px 20px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.yam__title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 20px 0;
+  font-weight: 700;
+}
+
+.yam__title em {
+  color: #ffd700;
+  font-style: italic;
+}
+
+.yam__desc {
+  font-size: 1.1rem;
+  opacity: 0.95;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+.yam__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 32px;
+  background: white;
+  color: #667eea;
+  border-radius: 50px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.yam__btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* ========== TIPOS DE ENCARGOS ========== */
+.yte {
+  padding: 80px 24px;
+}
+
+.yte__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.yte__card {
+  background: white;
+  border-radius: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.yte__card:hover {
+  border-color: var(--tc);
+}
+
+.yte__icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 2rem;
+}
+
+.yte__title {
+  font-size: 1.25rem;
+  margin: 15px 0 10px;
+  color: #1a202c;
+}
+
+.yte__desc {
+  color: #718096;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.yte__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: gap 0.3s;
+}
+
+.yte__link:hover {
+  gap: 10px;
+}
+
+/* ========== GALERÍA DE TRABAJOS ========== */
+.ygt {
+  padding: 80px 24px;
+  background: #f8f9ff;
+}
+
+.ygt__filtros {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.ygt__search {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+}
+
+.ygt__search i {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #a0aec0;
+}
+
+.ygt__search input {
+  width: 100%;
+  padding: 14px 16px 14px 48px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.ygt__search input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.ygt__cats {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ygt__cat {
+  padding: 12px 20px;
+  border: 2px solid #e2e8f0;
+  background: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.ygt__cat:hover,
+.ygt__cat--active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.ygt__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ygt__card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.ygt__img {
+  height: 220px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.ygt__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.ygt__card:hover .ygt__img img {
+  transform: scale(1.1);
+}
+
+.ygt__placeholder {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: #cbd5e0;
+}
+
+.ygt__info {
+  padding: 20px;
+}
+
+.ygt__info h3 {
+  margin: 0 0 10px;
+  color: #1a202c;
+  font-size: 1.15rem;
+}
+
+.ygt__info p {
+  color: #718096;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 15px;
+}
+
+.ygt__price {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #667eea22;
+  color: #667eea;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.ygt__empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #a0aec0;
+}
+
+.ygt__empty i {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .yam__card {
+    padding: 40px 24px;
+  }
+  
+  .yte__grid,
+  .ygt__grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .ygt__filtros {
+    flex-direction: column;
+  }
+  
+  .ygt__search {
+    min-width: 100%;
+  }
+}

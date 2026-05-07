@@ -1,0 +1,187 @@
+/* src/styles/HechoAMedida.css */
+
+/* Sección principal */
+.hecho-medida-section {
+  padding: 100px 24px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+}
+
+.hecho-medida-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card principal */
+.hecho-medida-card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 24px;
+  padding: 60px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+  color: white;
+  box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.hecho-medida-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Contenido de texto */
+.hecho-medida-content {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.hecho-medida-tag {
+  display: inline-block;
+  padding: 8px 20px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  backdrop-filter: blur(10px);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.hecho-medida-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 20px 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hecho-medida-title .highlight {
+  color: #ffd700;
+  font-style: italic;
+}
+
+.hecho-medida-text {
+  font-size: 1.1rem;
+  opacity: 0.95;
+  max-width: 500px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Botón WhatsApp */
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 32px;
+  background: white;
+  color: #667eea;
+  border-radius: 50px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp-icon {
+  font-size: 1.2rem;
+}
+
+/* Parte visual (iconos flotantes) */
+.hecho-medida-visual {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.visual-elementos {
+  position: relative;
+  width: 200px;
+  height: 200px;
+}
+
+.elemento {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  animation: float 3s ease-in-out infinite;
+}
+
+.elemento-1 { top: 0; left: 0; animation-delay: 0s; }
+.elemento-2 { top: 20px; right: 0; animation-delay: 0.5s; }
+.elemento-3 { bottom: 20px; left: 20px; animation-delay: 1s; }
+.elemento-4 { bottom: 0; right: 20px; animation-delay: 1.5s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hecho-medida-section {
+    padding: 60px 16px;
+  }
+  
+  .hecho-medida-card {
+    padding: 40px 24px;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 20px;
+  }
+  
+  .hecho-medida-title {
+    font-size: 2rem;
+  }
+  
+  .hecho-medida-text {
+    font-size: 1rem;
+  }
+  
+  .btn-whatsapp {
+    padding: 14px 28px;
+    font-size: 0.95rem;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .visual-elementos {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .elemento {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
